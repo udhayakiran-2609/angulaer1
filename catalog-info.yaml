@@ -1,0 +1,35 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+
+metadata:
+  name: angulaer1
+  description: angulaer1
+  annotations:
+    # GitHub Repository
+    github.com/project-slug: udhayakiran-2609/angulaer1
+
+    # TechDocs
+    backstage.io/techdocs-ref: dir:.
+
+    # Kubernetes
+    backstage.io/kubernetes-id: angulaer1
+
+    # GitHub Actions
+    github.com/workflows: deploy.yml
+
+    # Optional Grafana Dashboard
+    grafana/dashboard-selector: angulaer1
+
+    # Optional Prometheus
+    prometheus.io/rule: angulaer1
+
+  tags:
+    - angular
+    - gcp
+    - kubernetes
+
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:default/angulaer1
+  system: developer-portal

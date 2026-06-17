@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Group
+metadata:
+  name: angulaer1
+  description: angulaer1
+spec:
+  type: team
+  profile:
+    displayName: 
+  children: []
